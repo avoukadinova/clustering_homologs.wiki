@@ -33,3 +33,9 @@ Select 0 to not sort the input
 Select 1 to sort the input file in decreasing sequence length
 Select 2 to sort the input file in decreasing sequence abundance
 Select 3 to sort the input file in decreasing sequence length and abundance
+
+An example of running clust_horo is shown below.
+
+```{r eval=FALSE,echo=TRUE}
+./clust_horo -i sampleinput1.fasta -o ecoligenome -m 50 -t 0.80 -s 3
+```
