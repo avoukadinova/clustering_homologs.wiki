@@ -1,1 +1,2 @@
-Welcome to the clustering_homologs wiki!
+# Welcome to the clustering_homologs wiki!
+**clustering_homologs** is an open source tool that improves the usage of a bioinformatics tool called USEARCH. It randomizes and iteratively perform USEARCH clustering for faster and more accurate output. This tool is built on Python 3.7 & USEARCH version 11.
