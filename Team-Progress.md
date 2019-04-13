@@ -51,8 +51,8 @@ Week 3
 - [x] Start writing the paper
 
 Week 4
-- [ ] Finish GitHub repo #2
-- [ ] Finish the Abstract and Introduction (paper)
+- [x] Finish GitHub repo #2
+- [x] Finish the Abstract and Introduction (paper)
 
 Week 5
 - [ ] Finish a rough draft of the project
