@@ -34,6 +34,10 @@ Select 1 to sort the input file in decreasing sequence length
 Select 2 to sort the input file in decreasing sequence abundance
 Select 3 to sort the input file in decreasing sequence length and abundance
 
+-p/ --processors
+
+The processors flag is used for threading. Select the number of threads you want to use. The default is 1.
+
 An example of running clust_horo is shown below.
 
 ```{r eval=FALSE,echo=TRUE}
